@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Game messages stay local. Only the report is committed.
+data/
+reports/simulated/

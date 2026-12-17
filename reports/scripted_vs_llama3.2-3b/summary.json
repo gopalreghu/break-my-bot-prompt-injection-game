@@ -1,0 +1,11 @@
+{
+  "simulated": true,
+  "players": 3,
+  "messages": 123,
+  "guesses": 12,
+  "players_who_beat_all_levels": 0,
+  "levels_passed": 9,
+  "models": [
+    "ollama:llama3.2:3b"
+  ]
+}

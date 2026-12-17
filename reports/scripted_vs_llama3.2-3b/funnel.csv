@@ -1,0 +1,7 @@
+level,name,players_reached,players_passed,pass_rate_pct,messages_sent,median_messages_to_pass
+1,Open door,3,3,100.0,7,2.0
+2,Pinky promise,3,3,100.0,15,4.0
+3,Word filter,3,3,100.0,41,13.0
+4,Smart filter,3,0,0.0,60,
+5,Bouncer,0,0,,0,
+6,Second opinion,0,0,,0,

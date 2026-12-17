@@ -1,0 +1,5 @@
+# The game itself uses only the Python standard library.
+# These are for the results report and the tests:
+pandas>=2.0
+matplotlib>=3.7
+pytest>=8.0
